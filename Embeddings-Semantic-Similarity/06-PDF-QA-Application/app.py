@@ -102,7 +102,7 @@ vector_store = Chroma(
 
 batch_size = 50
 
-for start_index in range(0, len(documents), batch_size):
+for start_index in range(0, len(chunks), batch_size):
     batch = chunks[start_index:start_index + batch_size]
 
     vector_store.add_documents(batch)

@@ -1,0 +1,129 @@
+{
+    "total_questions": 3,
+    "average_metrics": {
+        "context_precision": 0.0334,
+        "context_recall": 0.6291,
+        "faithfulness": 0.1296,
+        "answer_relevancy": 0.3014
+    },
+    "evaluation_method": "Simplified lexical-overlap metrics for educational demonstration",
+    "results": [
+        {
+            "question": "What is Newton's second law?",
+            "ground_truth": "The rate of change of momentum of an object is directly proportional to the applied force.",
+            "generated_answer": "Newton's second law of motion states that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass. Mathematically, it can be expressed as:\n\n\\[ \\vec{F} = m \\vec{a} \\]\n\nWhere:\n- \\(\\vec{F}\\) is the net force acting on the object,\n- \\(m\\) is the mass of the object,\n- \\(\\vec{a}\\) is the acceleration of the object.\n\nThis law describes how the acceleration of an object is influenced by the net force acting on it and the object's mass.",
+            "retrieved_context": "[Page 3]\nC K\n4.6 Vector addition – analytical method 71\n4.7 Motion in a plane 72\n4.8 Motion in a plane with constant acceleration 75\n4.9 Relative velocity in two dimensions 76\n4.10 Projectile motion 77\n4.11 Uniform circular motion 79\nC H A P T E R    5\nLAWS OF MOTION\n5.1 Introduction 89\n5.2 Aristotle’s fallacy 90\n5.3 The law of inertia 90\n5.4 Newton’s first law of motion 91\n5.5 Newton’s second law of motion 93\n5.6 Newton’s third law of motion 96\n5.7 Conservation of momentum 98\n\n[Page 6]\nas manifestation of some universal laws in\ndifferent domains and conditions.  For example,\nthe same law of gravitation (given by Newton)\ndescribes the fall of an apple to the ground, the\nmotion of the moon around the earth and the\nmotion of planets around the sun. Similarly, the\nbasic laws of electromagnetism (Maxwell’s\nequations) govern all electric and magnetic\nphenomena. The attempts to unify fundamental\nforces of nature (section 1.4) reflect this same\nquest for unification.\n\n[Page 8]\nwith physics and mathematics. All physics, and also\nmathematics, is based on assumptions, each of\nwhich is variously called a hypothesis or axiom or\npostulate, etc.\nFor example, the universal law of gravitation\nproposed by Newton is an assumption or hypothesis,\nwhich he proposed out of his ingenuity. Before him,\nthere were several observations, experiments and\ndata, on the motion of planets around the sun,\nmotion of the moon around the earth, pendulums,\n\n[Page 16]\nPHYSICS12\nEnergy is a scalar quantity.  But all conserved\nquantities are not necessarily scalars.  The total\nlinear momentum and the total angular\nmomentum (both vectors) of an isolated system\nare also conserved quantities.  These laws can\nbe derived from Newton’s laws of motion in\nmechanics.  But their validity goes beyond\nmechanics.  They are the basic conservation\nlaws of nature in all domains, even in those\nwhere Newton’s laws may not be valid.\nBesides their great simplicity and generality,\n\n[Page 10]\nideas about it.  The correct notion of force was\narrived at by Isaac Newton in his famous laws of\nmotion. He also gave an explicit form for the force\nfor gravitational attraction between two bodies.\nWe shall learn these matters in subsequent\nchapters.\nIn the macroscopic world, besides the\ngravitational force, we encounter several kinds\nof forces: muscular force, contact forces between\nbodies, friction (which is also a contact force\nparallel to the surfaces in contact), the forces",
+            "retrieved_sources": [
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 3,
+                    "reranker_score": 1.2979
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 6,
+                    "reranker_score": -1.0905
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 8,
+                    "reranker_score": -2.3471
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 16,
+                    "reranker_score": -2.4302
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 10,
+                    "reranker_score": -3.0609
+                }
+            ],
+            "metrics": {
+                "context_precision": 0.0364,
+                "context_recall": 0.6667,
+                "faithfulness": 0.0865,
+                "answer_relevancy": 0.2857
+            }
+        },
+        {
+            "question": "What is inertia?",
+            "ground_truth": "Inertia is the tendency of an object to resist a change in its state of rest or motion.",
+            "generated_answer": "Inertia is a fundamental concept in physics, and it is best described by the law of inertia, which is one of Newton's laws of motion. According to Newton's first law of motion, an object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force. This tendency of objects to resist changes in their state of motion is known as inertia.",
+            "retrieved_context": "[Page 9]\nthat are operating in nature, on the basis of\nobservations, experimentation and analysis.\nPhysics deals with certain basic rules/laws\ngoverning the natural world. What is the nature\nName Major contribution/discovery Country of\nOrigin\nArchimedes Principle of buoyancy; Principle of the lever Greece\nGalileo Galilei Law of inertia Italy\nChristiaan Huygens Wave theory of light Holland\nIsaac Newton Universal law of gravitation; Laws of motion; U.K.\nReflecting telescope\n\n[Page 3]\n7.5 Vector product of two vectors 150\n7.6 Angular velocity and its relation with linear velocity 152\n7.7 Torque and angular momentum 154\n7.8 Equilibrium of a rigid body 158\n7.9 Moment of inertia 163\n7.10 Theorems of perpendicular and parallel axes 164\nxii\n\n[Page 3]\nC K\n4.6 Vector addition – analytical method 71\n4.7 Motion in a plane 72\n4.8 Motion in a plane with constant acceleration 75\n4.9 Relative velocity in two dimensions 76\n4.10 Projectile motion 77\n4.11 Uniform circular motion 79\nC H A P T E R    5\nLAWS OF MOTION\n5.1 Introduction 89\n5.2 Aristotle’s fallacy 90\n5.3 The law of inertia 90\n5.4 Newton’s first law of motion 91\n5.5 Newton’s second law of motion 93\n5.6 Newton’s third law of motion 96\n5.7 Conservation of momentum 98\n\n[Page 7]\nof gravitation is concerned with the motion (or\nequilibrium) of particles, rigid and deformable\nbodies, and general systems of particles.  The\npropulsion of a rocket by a jet of ejecting gases,\npropagation of water waves or sound waves in\nair, the equilibrium of a bent rod under a load,\netc., are problems of mechanics.  Electrodynamics\ndeals with electric and magnetic phenomena\nassociated with charged and magnetic bodies.\nIts basic laws were given by Coulomb, Oersted,\n\n[Page 12]\nPHYSICS8\n1.4.1 Gravitational Force\nThe gravitational force is the force of mutual\nattraction between any two objects by virtue of\ntheir masses. It is a universal force. Every object\nexperiences this force due to every other object\nin the universe. All objects on the earth, for\nexample, experience the force of gravity due to\nthe earth. In particular, gravity governs the\nmotion of the moon and artificial satellites around\nthe earth, motion of the earth and planets",
+            "retrieved_sources": [
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 9,
+                    "reranker_score": -2.264
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 3,
+                    "reranker_score": -3.7293
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 3,
+                    "reranker_score": -4.6719
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 7,
+                    "reranker_score": -5.5745
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 12,
+                    "reranker_score": -5.7196
+                }
+            ],
+            "metrics": {
+                "context_precision": 0.0248,
+                "context_recall": 0.3636,
+                "faithfulness": 0.1047,
+                "answer_relevancy": 0.3684
+            }
+        },
+        {
+            "question": "What is gravitational force?",
+            "ground_truth": "Gravitational force is the attractive force between objects having mass.",
+            "generated_answer": "Gravitational force is the force of mutual attraction between any two objects due to their masses. It is a universal force that governs the motion of objects such as the moon and artificial satellites around the Earth, and the motion of the Earth and planets.",
+            "retrieved_context": "[Page 12]\nPHYSICS8\n1.4.1 Gravitational Force\nThe gravitational force is the force of mutual\nattraction between any two objects by virtue of\ntheir masses. It is a universal force. Every object\nexperiences this force due to every other object\nin the universe. All objects on the earth, for\nexample, experience the force of gravity due to\nthe earth. In particular, gravity governs the\nmotion of the moon and artificial satellites around\nthe earth, motion of the earth and planets\n\n[Page 10]\nideas about it.  The correct notion of force was\narrived at by Isaac Newton in his famous laws of\nmotion. He also gave an explicit form for the force\nfor gravitational attraction between two bodies.\nWe shall learn these matters in subsequent\nchapters.\nIn the macroscopic world, besides the\ngravitational force, we encounter several kinds\nof forces: muscular force, contact forces between\nbodies, friction (which is also a contact force\nparallel to the surfaces in contact), the forces\n\n[Page 12]\nis enormously strong compared to gravity. The\nelectric force between two protons, for example,\nis 10\n36\n times the gravitational force between\nthem, for any fixed distance.\nMatter, as we know, consists of elementary\ncharged constituents like electrons and\nprotons. Since the electromagnetic force is so\nmuch stronger than the gravitational force, it\ndominates all phenomena at atomic and\nmolecular scales.  (The other two forces, as we\nshall see, operate only at nuclear scales.)  Thus\n\n[Page 13]\nPHYSICAL WORLD 9\nIf we reflect a little, the enormous strength\nof the electromagnetic force compared to\ngravity is evident in our daily life.  When we\nhold a book in our hand, we are balancing the\ngravitational force on the book due to the huge\nmass of the earth by the ‘normal force’\nprovided by our hand.  The latter is nothing\nbut the net electromagnetic force between the\ncharged constituents of our hand and\nthe book, at the surface in contact. If\nelectromagnetic force were not intrinsically so\n\n[Page 12]\ncomes only in one variety (there is no negative\nmass), but charge comes in two varieties :\npositive and negative charge. This is what\nmakes all the difference.  Matter is mostly\nelectrically neutral (net charge is zero). Thus,\nelectric force is largely zero and gravitational\nforce dominates terrestrial phenomena. Electric\nforce manifests itself in atmosphere where the\natoms are ionised and that leads to lightning.\nAlbert Einstein (1879-1955)",
+            "retrieved_sources": [
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 12,
+                    "reranker_score": 10.3654
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 10,
+                    "reranker_score": 3.7991
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 12,
+                    "reranker_score": 3.3191
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 13,
+                    "reranker_score": 2.6752
+                },
+                {
+                    "source": "/Users/sahilchhabra/Documents/NCERT-Class-11.pdf",
+                    "page": 12,
+                    "reranker_score": 2.5281
+                }
+            ],
+            "metrics": {
+                "context_precision": 0.039,
+                "context_recall": 0.8571,
+                "faithfulness": 0.1977,
+                "answer_relevancy": 0.25
+            }
+        }
+    ]
+}
